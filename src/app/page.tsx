@@ -193,7 +193,21 @@ export default function Home() {
 
             <ul className="plain-list">
               {credentials.map((item) => (
-                <li key={item}>{item}</li>
+                <li key={item.label}>
+                  {item.href ? (
+                    <a
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="credential-link"
+                    >
+                      {item.label} ↗
+                    </a>
+                  ) : (
+                    <span>{item.label}</span>
+                  )}
+                  <span className="credential-status"> · {item.status}</span>
+                </li>
               ))}
             </ul>
           </div>
