@@ -538,3 +538,15 @@ a:hover {
     font-size: 30px;
   }
 }
+
+
+.credential-link {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-color: #c7d3dc;
+  text-underline-offset: 3px;
+}
+
+.credential-status {
+  color: var(--muted);
+}
