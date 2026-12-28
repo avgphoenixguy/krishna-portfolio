@@ -151,9 +151,21 @@ export const education = {
 };
 
 export const credentials = [
-  "CFA Level II Candidate",
-  "FRM Part I Cleared",
-  "Advanced Trading Algorithms - Indian School of Business",
+  {
+    label: "CFA Institute Credential",
+    status: "CFA Level II Candidate",
+    href: "https://credentials.cfainstitute.org/78239492-a0de-4fd4-adf2-534296e386da",
+  },
+  {
+    label: "FRM Part I",
+    status: "Cleared",
+    href: "https://my.garp.org/DigitalBadgeFRMI?id=003Po00000ttTmmIAE",
+  },
+  {
+    label: "Advanced Trading Algorithms",
+    status: "Indian School of Business",
+    href: "",
+  },
 ];
 
 export const skills = [
